@@ -1,0 +1,101 @@
+/* ============================================================
+   Global Styles — Aymane Bouchbih Portfolio
+   ============================================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-primary: #0A0F1E;
+  --bg-secondary: #0D1526;
+  --bg-card: #111827;
+  --accent-blue: #00B4D8;
+  --accent-teal: #00F5D4;
+  --text-primary: #E2E8F0;
+  --text-secondary: #94A3B8;
+  --border-subtle: rgba(0, 180, 216, 0.15);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Space Grotesk', sans-serif;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent-blue);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-teal);
+}
+
+/* Selection */
+::selection {
+  background: rgba(0, 180, 216, 0.3);
+  color: #fff;
+}
+
+/* Section base */
+.section {
+  padding: 100px 0;
+  position: relative;
+}
+
+/* Grid texture overlay */
+.grid-texture {
+  background-image: 
+    linear-gradient(rgba(0, 180, 216, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 180, 216, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+/* Gradient text utility */
+.gradient-text {
+  background: linear-gradient(135deg, #00B4D8, #00F5D4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Fira Code for monospace elements */
+.mono {
+  font-family: 'Fira Code', monospace;
+}
+
+/* Glow effects */
+.glow-blue {
+  box-shadow: 0 0 20px rgba(0, 180, 216, 0.3), 0 0 40px rgba(0, 180, 216, 0.1);
+}
+
+.glow-teal {
+  box-shadow: 0 0 20px rgba(0, 245, 212, 0.3);
+}
+
+/* Card hover glow */
+.card-hover {
+  transition: all 0.3s ease;
+}
+.card-hover:hover {
+  box-shadow: 0 0 30px rgba(0, 180, 216, 0.25), 0 8px 32px rgba(0, 0, 0, 0.4);
+  border-color: rgba(0, 180, 216, 0.5) !important;
+  transform: translateY(-4px);
+}
